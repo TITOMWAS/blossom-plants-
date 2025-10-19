@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blossom - Quality Plants in Kenya</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader active">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span>🌿</span>
+                <h1>Blossom</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Plants</a></li>
+                <li><a href="#fibre-products">Vases & Soil</a></li>
+                <li><a href="#about">Why Us</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="mini-cart-preview"></div>
+                <button class="order-button">Order Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Welcome to Blossom</h1>
+            <p>Your trusted source for quality plants, fibre vases, and gardening supplies in Kenya</p>
+            <button class="cta-button">Shop Now</button>
+            <blockquote>
+                "Growing Kenya, one plant at a time. We provide quality plants and gardening essentials to help you create beautiful spaces."
+            </blockquote>
+            <div class="delivery-note">
+                <i class="fas fa-truck"></i> We deliver across Kenya only
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2>Our Featured Plants</h2>
+            <p>Quality plants and seedlings for your garden</p>
+            
+            <!-- Product Filter System -->
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="seedling">Seedlings</button>
+                <button class="filter-btn" data-filter="fruit">Fruit Plants</button>
+                <button class="filter-btn" data-filter="flower">Flowers</button>
+                <button class="filter-btn" data-filter="ornamental">Ornamental Trees</button>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card seedling" data-id="p1">
+                    <img src="images/spinach.png" alt="Spinach seedlings">
+                    <h3>Spinach Seedlings</h3>
+                    <p>Fresh, healthy Spinach seedlings ready for planting</p>
+                    <div class="product-footer">
+                        <span class="price">KES 3</span>
+                        <span class="type">Seedling</span>
+                        <button class="order-btn">Order</button>
+                    </div>
+                </div>
+                <div class="product-card seedling" data-id="p2">
+                    <img src="images/sukuma wiki.png" alt="Sukuma wiki seedlings">
+                    <h3>Sukuma  wiki Seedlings</h3>
+                    <p>Get fresh, thriving Sukuma wiki seedlings—ideal for planting now!</p>
+                    <div class="product-footer">
+                        <span class="price">KES 3</span>
+                        <span class="type">Seedling</span>
+                        <button class="order-btn">Order</button>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card fruit" data-id="p2">
+                    <img src="images/?auto=format&fit=crop&w=400" alt="Mango tree sapling">
+                    <h3>Mango Tree Sapling</h3>
+                    <p>High-quality mango tree sapling, fruit-bearing variety</p>
+                    <div class="product-footer">
+                        <span class="price">KES 500</span>
+                        <button class="order-btn">Order</button>
+                    </div>
+                </div>
+                <!-- Add with your other fruit plants -->
+<div class="product-card fruit" data-id="p13">
+    <img src="images/passion-fruit.jpg" alt="Passion fruit vine">
+    <h3>Passion Fruit Vine</h3>
+    <p>High-yielding purple passion fruit variety</p>
+    <div class="product-footer">
+        <span class="price">KES 400</span>
+        <span class="type">Fruit</span>
+        <button class="order-btn">Order</button>
+    </div>
+</div>
+<div class="product-card fruit" data-id="p13">
+    <img src="images/tangerine grafted.png" alt="tangerine fruit">
+    <h3>tangerine grafted</h3>
+    <p>High-yielding tangerine grafted fruit variety</p>
+    <div class="product-footer">
+        <span class="price">KES 400</span>
+        <span class="type">Fruit</span>
+        <button class="order-btn">Order</button>
+    </div>
+</div>
+<div class="product-card fruit" data-id="p14">
+    <img src="images/lemon-tree.jpg" alt="Lemon tree">
+    <h3>Lemon Tree</h3>
+    <p>Dwarf lemon tree perfect for home gardens</p>
+    <div class="product-footer">
+        <span class="price">KES 550</span>
+        <span class="type">Fruit</span>
+        <button class="order-btn">Order</button>
+    </div>
+</div>
+                <!-- Product 3 -->
+                <div class="product-card ornamental" data-id="p3">
+                    <img src="images/ Lemon Cypress.jpeg?auto=format&fit=crop&w=400&h=300" alt="lemon cypress">
+                    <h3>lemon cypress</h3>
+                    <p>Lemon Cypress is a fast-growing, bright green ornamental tree with a fresh lemon scent, perfect for pots or garden landscaping.</p>
+                    <div class="product-footer">
+                        <span class="price">KES 300</span>
+                        <button class="order-btn">Order</button>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card flower" data-id="p4">
+                    <img src="images/rose flower.jpeg?auto=format&fit=crop&w=400&h=300" alt="Rose flower plant">
+                    <h3>Rose Flower Plant</h3>
+                    <p>Beautiful roses perfect for your garden</p>
+                    <div class="product-footer">
+                        <span class="price">KES 250</span>
+                        <button class="order-btn">Order</button>
+                    </div>
+                </div>
+                <!-- Add with your other flower plants -->
+<div class="product-card flower" data-id="p15">
+    <img src="images/hibiscus.jpg" alt="Hibiscus plant">
+    <h3>Hibiscus Plant</h3>
+    <p>Vibrant tropical flowers that attract butterflies</p>
+    <div class="product-footer">
+        <span class="price">KES 300</span>
+        <span class="type">Flower</span>
+        <button class="order-btn">Order</button>
+    </div>
+</div>
+
+<div class="product-card flower" data-id="p16">
+    <img src="images/jasmine.jpg" alt="Jasmine plant">
+    <h3>Jasmine Plant</h3>
+    <p>Fragrant white flowers perfect for trellises</p>
+    <div class="product-footer">
+        <span class="price">KES 350</span>
+        <span class="type">Flower</span>
+        <button class="order-btn">Order</button>
+    </div>
+</div>
+                <!-- Product 5 -->
+          <div class="product-card ornamental" data-id="p7">
+            <img src="images/Sago Palm.jpeg" alt="sago palm">
+            <h3>sago palm</h3>
+            <p> slow-growing ornamental palm ideal for tropical gardens and containers.
+            </p>
+            <div class="product-footer">
+                <span class="price">KES 450</span>
+                <button class="order-btn">Order</button>
+            </div>
+        </div>
+    </div>      
+                
+                
+    </section>
+
+    <!-- Fibre Vases and Soil Section -->
+    <section class="fibre-products" id="fibre-products">
+        <div class="container">
+            <h2>Gardening Essentials</h2>
+            
+            <!-- Fibre Vases Slider -->
+            <div class="slider-container">
+                <h3>Fibre Vases</h3>
+                <div class="slider ornamental-slider">
+                    <button class="slide-btn ornamental-left"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slide-track ornamental-track">
+                        <div class="slide current-slide" data-id="v1">
+                            <img src="images/small fibre vase.jpeg" alt="Small Fibre Vase">
+                            <h4>Small Fibre Vase</h4>
+                            <p>Perfect for tabletop plants (15cm diameter)</p>
+                            <p class="price">KES 450</p>
+                            <button class="order-btn">Add to Cart</button>
+                        </div>
+                        <div class="slide" data-id="v2">
+                            <img src="images/medium fibre vase.jpeg" alt="Medium Fibre Vase">
+                            <h4>Medium Fibre Vase</h4>
+                            <p>Ideal for medium-sized plants (25cm diameter)</p>
+                            <p class="price">KES 750</p>
+                            <button class="order-btn">Add to Cart</button>
+                        </div>
+                        <div class="slide" data-id="v3">
+                            <img src="images/large fibre vase.jpeg" alt="Large Fibre Vase">
+                            <h4>Large Fibre Vase</h4>
+                            <p>For floor plants and trees (40cm diameter)</p>
+                            <p class="price">KES 1,200</p>
+                            <button class="order-btn">Add to Cart</button>
+                        </div>
+                        <div class="slide" data-id="v4">
+                            <img src="images/decorative fibre vase.jpeg" alt="Decorative Fibre Vase">
+                            <h4>Decorative Fibre Vase</h4>
+                            <p>Ornamental design with patterns</p>
+                            <p class="price">KES 950</p>
+                            <button class="order-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <button class="slide-btn ornamental-right"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Clay Pots Slider -->
+            <div class="slider-container">
+                <h3>Clay Pots</h3>
+                <div class="slider claypots-slider">
+                    <button class="slide-btn claypots-left"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slide-track claypots-track">
+                        <div class="slide current-slide" data-id="c1">
+                            <img src="images/clay-pot-placeholder.jpg" alt="Small Clay Pot">
+                            <h4>Small Clay Pot</h4>
+                            <p>Classic clay pot for herbs and succulents (12cm diameter)</p>
+                            <p class="price">KES 300</p>
+                            <button class="order-btn">Add to Cart</button>
+                        </div>
+                        <div class="slide" data-id="c2">
+                            <img src="images/clay-pot-placeholder.jpg" alt="Medium Clay Pot">
+                            <h4>Medium Clay Pot</h4>
+                            <p>Perfect for medium houseplants (20cm diameter)</p>
+                            <p class="price">KES 500</p>
+                            <button class="order-btn">Add to Cart</button>
+                        </div>
+                        <div class="slide" data-id="c3">
+                            <img src="images/clay-pot-placeholder.jpg" alt="Large Clay Pot">
+                            <h4>Large Clay Pot</h4>
+                            <p>Great for outdoor or large indoor plants (30cm diameter)</p>
+                            <p class="price">KES 800</p>
+                            <button class="order-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <button class="slide-btn claypots-right"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+            
+            <!-- Red Soil Products -->
+            <div class="product-category">
+                <h3>Gardening Soil</h3>
+                <div class="product-grid">
+                    <div class="product-card" data-id="s1">
+                        <img src="images/Premium red soil.png" alt="Premium Red Soil">
+                        <h3>Premium Red Soil</h3>
+                        <p>Nutrient-rich soil for optimal plant growth (per 50kg bag)</p>
+                        <div class="product-footer">
+                            <span class="price">KES 800</span>
+                            <button class="order-btn">Order</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-id="s2">
+                        <img src="images/red soil mix.png" alt="Soil Mix">
+                        <h3>Red Soil Mix</h3>
+                        <p>Red soil with compost blend (per 50kg bag)</p>
+                        <div class="product-footer">
+                            <span class="price">KES 1,000</span>
+                            <button class="order-btn">Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us" id="about">
+        <div class="container">
+            <h2>Why Choose Blossom?</h2>
+            
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Quality Plants</h3>
+                    <p>We provide only the highest quality plants and seedlings, carefully selected for the Kenyan climate.</p>
+                </div>
+                
+                <div class="feature">
+                    <i class="fas fa-truck"></i>
+                    <h3>Kenya-wide Delivery</h3>
+                    <p>Fast and reliable delivery across all counties in Kenya, ensuring your plants arrive fresh and healthy.</p>
+                </div>
+                
+                <div class="feature">
+                    <i class="fas fa-heart"></i>
+                    <h3>Expert Care</h3>
+                    <p>Our plants are grown with love and expertise, providing you with the best start for your garden.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial">
+                    <p>"The quality of Blossom's fibre vases exceeded my expectations! My plants have never looked better."</p>
+                    <div class="author">- Jane K., Nairobi</div>
+                </div>
+                <div class="testimonial">
+                    <p>"Excellent customer service and my mango sapling is thriving after just 3 months!"</p>
+                    <div class="author">- Michael W., Mombasa</div>
+                </div>
+                <div class="testimonial">
+                    <p>"The red soil mix transformed my garden. My vegetables are growing twice as fast!"</p>
+                    <div class="author">- Sarah M., Nakuru</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">Do you deliver soil nationwide?</div>
+                    <div class="faq-answer">Yes, we deliver to all counties in Kenya. Delivery costs vary by location.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How often should I water plants in fibre vases?</div>
+                    <div class="faq-answer">Fibre vases require watering every 2-3 days as they allow better drainage.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can I return plants if they don't grow?</div>
+                    <div class="faq-answer">We offer a 30-day guarantee on all plants with proper care instructions.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What's the difference between your soil options?</div>
+                    <div class="faq-answer">Our premium red soil is pure, while the mix contains compost for extra nutrients.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Ready to start your garden? Contact us today!</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>Phone</span>
+                            <p>+254 720 949 699</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>Email</span>
+                            <p>eunicekagwi@gmail.com</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location</span>
+                            <p>Nairobi, Kenya</p>
+                        </li>
+                    </ul>
+                    
+                    <div class="quick-order">
+                        <h3>Quick Order Options</h3>
+                        <button class="whatsapp-btn">
+                            <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                        </button>
+                        <button class="call-btn">
+                            <i class="fas fa-phone"></i> Call to Order
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send us a message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email (Optional)</label>
+                            <input type="email" id="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.808560553003!2d36.82114931475397!3d-1.2883858359793864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10d664f5b5c9%3A0x4e35e21e55f0b4e1!2sNairobi!5e0!3m2!1sen!2ske!4v1620000000000!5m2!1sen!2ske" 
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <h3>Subscribe to Our Gardening Tips</h3>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">
+                <span>🌿</span>
+                <h2>Blossom</h2>
+            </div>
+            <p>Growing Kenya, one plant at a time</p>
+            
+            <div class="footer-contact">
+                <p><i class="fas fa-phone"></i> +254 720 949 699</p>
+                <p><i class="fas fa-envelope"></i> eunicekagwi@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+            </div>
+            
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Blossom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal">
+        <div class="cart-modal-header">
+            <h3>Your Shopping Cart</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-modal-body">
+            <div class="cart-empty">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Your cart is empty</p>
+            </div>
+            <!-- Cart items will be inserted here by JavaScript -->
+        </div>
+        <div class="cart-summary">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span>KES 0</span>
+            </div>
+            <button class="cart-checkout-btn">Checkout</button>
+            <button class="clear-cart-btn" style="margin-left:10px; background:#ff5252; color:#fff;">Clear Cart</button>
+        </div>
+    </div>
+    <div class="overlay"></div>
+
+    <!-- Product Quick View Modal -->
+    <div class="product-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Live Chat Widget -->
+    <div class="live-chat">
+        <div class="chat-header">Need Help? <span>Chat with us</span></div>
+        <div class="chat-body">
+            <div class="chat-messages">
+                <div class="chat-message bot">
+                    <p>Hello! How can we help you today?</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message..." id="chatInput">
+                <button id="sendChat"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/254720949699" class="float-whatsapp" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
